@@ -1,0 +1,22 @@
+# === Core Utilities ===
+numpy
+pandas
+
+# === Computer Vision ===
+opencv-python
+mediapipe
+
+# === Audio Processing ===
+librosa
+soundfile
+
+# === Security & Encryption ===
+cryptography
+
+# === Visualization ===
+matplotlib
+Pillow
+
+# === Optional (for data handling, logs, etc.) ===
+# csv, json, logging, hashlib, base64, getpass, datetime, pathlib
+# are part of Python's standard library — no install needed.
